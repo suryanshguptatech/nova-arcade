@@ -1,0 +1,15 @@
+/* TEAM */
+Developer: Suryansh Gupta
+Contact: suryanshguptatech789@gmail.com
+Portfolio: https://suryanshgupta-sigma.vercel.app/
+GitHub: https://github.com/suryanshguptatech
+LinkedIn: https://www.linkedin.com/in/suryansh-gupta-615555436
+
+/* SITE */
+Name: NovaArcade
+Language: English
+Doctype: HTML5
+Standards: W3C, Responsive, 60fps Canvas
+Stack: React 18, TypeScript, Tailwind CSS, Canvas 2D, Web Audio API, Zustand
+
+No bulky engines used, JUST VIBE.
