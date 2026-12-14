@@ -1,4 +1,5 @@
 import { Routes, Route } from 'react-router-dom';
+import { Analytics } from '@vercel/analytics/react';
 import { Home } from './pages/Home';
 import { GamePage } from './pages/GamePage';
 import { Shop } from './pages/Shop';
@@ -12,6 +13,7 @@ export default function App() {
         <Route path="/shop" element={<Shop />} />
         <Route path="*" element={<Home />} />
       </Routes>
+      <Analytics />
     </>
   );
 }
